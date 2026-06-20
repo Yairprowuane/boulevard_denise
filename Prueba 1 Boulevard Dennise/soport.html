@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Soporte Denise</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+  <header class="topbar">
+    <img src="./Imagenes/Log_fond/Ico_Denise.jpg" alt="Logo Empresa" class="logo">
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">☰</button>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="Html.html">Inicio</a></li>
+        <li class="nav-dropdown" id="categorias-dropdown">
+          <a href="#" class="dropdown-toggle">Categorías ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="tienda.html?categoria=nuevo">Nuevo</a></li>
+            <li><a href="tienda.html?categoria=ofertas">Ofertas</a></li>
+            <li><a href="tienda.html?categoria=hombres">Ropa para Hombres</a></li>
+            <li><a href="tienda.html?categoria=mujer">Ropa de mujer</a></li>
+            <li><a href="tienda.html?categoria=ninos">Ropa de niñ@</a></li>
+          </ul>
+        </li>
+        <li><a href="tienda.html">Tienda</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="searchbar">
+      <input id="search-input" type="text" placeholder="Buscar ropa...">
+      <button id="search-btn">🔍</button>
+    </div>
+    <div class="icons">
+      <a href="#login">Cuenta</a>
+      <a href="soport.html" class="dropdown-toggle">Ayuda</a>
+      <a href="#carrito">🛒</a>
+    </div>
+  </header>
+
+  <main class="support-page">
+    <div class="support-container">
+      <section class="support-panel">
+        <div class="support-header">
+          <h1>Soporte Denise</h1>
+          <p>En qué podemos ayudarte</p>
+        </div>
+
+        <section class="support-recent">
+          <h2>PRODUCTOS RECIENTES</h2>
+          <div class="support-list" id="support-recents">
+            <!-- Aquí se mostrarán automáticamente los productos comprados por el usuario -->
+          </div>
+        </section>
+
+        <section class="support-options">
+          <h2>Opciones de soporte</h2>
+          <div class="support-options-grid">
+            <a href="#" class="support-option-card">Compras</a>
+            <a href="#" class="support-option-card">Mi cuenta</a>
+            <a href="#" class="support-option-card">Cliente</a>
+            <a href="#" class="support-option-card">Ropa, Publicación, etc.</a>
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-columns">
+      <div class="footer-column">
+        <h3>Recursos</h3>
+        <a href="#">Buscar Tienda</a>
+        <a href="#">Hazte Miembro</a>
+        <a href="#">Envíanos tus Comentarios</a>
+      </div>
+      <div class="footer-column">
+        <h3>Ayuda</h3>
+        <a href="#">Obtener Ayuda</a>
+        <a href="#">Estado del Pedido</a>
+        <a href="#">Envío y Entrega</a>
+        <a href="#">Devoluciones</a>
+        <a href="#">Opciones de Pago</a>
+        <a href="#">Comunícate con Nosotros</a>
+      </div>
+      <div class="footer-column">
+        <h3>Boulevard Denise</h3>
+        <a href="#">Acerca de Boulevard Denise</a>
+        <a href="#">Noticias</a>
+        <a href="#">Empleo</a>
+        <a href="#">Inversionistas</a>
+        <a href="#">Sostenibilidad</a>
+        <a href="#">Reportar un Problema</a>
+      </div>
+      <div class="footer-column">
+        <h3>Promociones y descuentos</h3>
+        <a href="#">Hot Sale</a>
+        <a href="#">Descuento para estudiantes</a>
+        <a href="#">Descuento para maestros</a>
+        <a href="#">Descuento de cumpleaños</a>
+        <a href="#">Meses sin intereses</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Boulevard Denise, Inc. Todos los derechos reservados</p>
+      <div class="footer-links">
+        <a href="#">Guías</a>
+        <a href="#">Términos de Uso</a>
+        <a href="#">Términos de Venta</a>
+        <a href="#">Detalles de la Empresa</a>
+        <a href="#">Política de Privacidad y Cookies</a>
+        <a href="#">Configuración de Privacidad y Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="javascript.js"></script>
+</body>
+</html>
